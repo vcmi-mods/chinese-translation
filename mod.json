@@ -1,7 +1,7 @@
 {
 	"name" : "Chinese translation",
 	"description" : "来自《魔法门之英雄无敌III：完整版》（Heroes of Might and Magic III: Complete）的中文翻译。",
-	"version" : "1.0.4",
+	"version" : "1.0.5",
 	"author" : "YueR",
 	"contact" : "Wechat ID:lishaoxia1985",
 	"language" : "chinese",
@@ -10,6 +10,9 @@
 		"min" : "1.2.0"
 	},
 	"changelog" : {
+		"1.0.5" : [
+			"Official mandarin voices added"
+		],
 		"1.0.4" : [
 			"Translation improvements"
 		],
